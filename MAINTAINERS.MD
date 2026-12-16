@@ -5,4 +5,4 @@
 | KDDI     | Kenichi Yamamoto      | @yamamoto0104    |
 | DT       | Georgios Papadopoulos | @grgpapadopoulos |
 | DT       | Noel Wirzius          | @Noel-Wirzius-DT |
-| Telefónica | Fernando Prado Cabrillo | @fernandopradocabrillo |
+| Telefónica | Alberto Ramos | @albertoramosmonagas |
