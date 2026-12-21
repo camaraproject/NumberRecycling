@@ -5,11 +5,11 @@
 <a href="https://github.com/camaraproject/NumberRecycling" title="Repo Size"><img src="https://img.shields.io/github/repo-size/camaraproject/NumberRecycling?style=plastic"></a>
 <a href="https://github.com/camaraproject/NumberRecycling/blob/main/LICENSE" title="License"><img src="https://img.shields.io/badge/License-Apache%202.0-green.svg?style=plastic"></a>
 <a href="https://github.com/camaraproject/NumberRecycling/releases/latest" title="Latest Release"><img src="https://img.shields.io/github/release/camaraproject/NumberRecycling?style=plastic"></a>
-<a href="https://github.com/camaraproject/Governance/blob/main/ProjectStructureAndRoles.md" title="Sandbox API Repository"><img src="https://img.shields.io/badge/Sandbox%20API%20Repository-yellow?style=plastic"></a>
+<a href="https://github.com/camaraproject/Governance/blob/main/ProjectStructureAndRoles.md" title="Incubating API Repository"><img src="https://img.shields.io/badge/Incubating%20API%20Repository-green?style=plastic"></a>
 
 # NumberRecycling
 
-Sandbox API Repository to describe, develop, document, and test the NumberRecycling API within the [Know Your Customer (KYC)](https://lf-camaraproject.atlassian.net/wiki/x/I4DGB) Sub Project.
+Incubating API Repository to evolve and maintain the definitions and documentation of the NumberRecycling API within the [Know Your Customer (KYC)](https://lf-camaraproject.atlassian.net/wiki/x/I4DGB) Sub Project.
 
 * API Repository [wiki page](https://lf-camaraproject.atlassian.net/wiki/x/ggCaBQ)
 * CAMARA Resources [whitepaper "CAMARA APIs: Functional Differences"](https://camaraproject.org/wp-content/uploads/sites/12/2026/06/CAMARA-wp_api_diff_060126a.pdf)
@@ -22,6 +22,7 @@ Sandbox API Repository to describe, develop, document, and test the NumberRecycl
 * Describe, develop, document, and test the API
 * Supporting documentation: [How to Use the Number Recycling API](documentation/SupportingDocuments/HowtoUseAPI.md) (flow diagram from the API consumer perspective)
 * Started: August 2024
+* Incubating stage since: December 2026
 
 <!-- CAMARA:RELEASE-INFO:START -->
 <!-- The following section is automatically maintained by the CAMARA project-administration tooling: https://github.com/camaraproject/project-administration -->
